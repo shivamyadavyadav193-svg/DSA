@@ -74,6 +74,7 @@
 | [1929-concatenation-of-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1929-concatenation-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Dynamic Programming
 |  |
@@ -124,6 +125,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2000-reverse-prefix-of-word) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## String
 |  |
 | ------- |
@@ -162,6 +164,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2000-reverse-prefix-of-word](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2810-faulty-keyboard](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2810-faulty-keyboard) |
 ## Sorting
