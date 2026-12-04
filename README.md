@@ -124,6 +124,7 @@
 | [0832-flipping-an-image](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0905-sort-array-by-parity) |
+| [0925-long-pressed-name](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2000-reverse-prefix-of-word) |
@@ -152,6 +153,7 @@
 | [0709-to-lower-case](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0771-jewels-and-stones) |
 | [0844-backspace-string-compare](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0844-backspace-string-compare) |
+| [0925-long-pressed-name](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0925-long-pressed-name) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1108-defanging-an-ip-address) |
