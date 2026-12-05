@@ -120,6 +120,7 @@
 | [0443-string-compression](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0567-permutation-in-string](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0658-find-k-closest-elements) |
 | [0832-flipping-an-image](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0844-backspace-string-compare) |
@@ -150,6 +151,7 @@
 | [0520-detect-capital](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0567-permutation-in-string](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0771-jewels-and-stones) |
 | [0844-backspace-string-compare](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0844-backspace-string-compare) |
@@ -205,6 +207,7 @@
 | [0409-longest-palindrome](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0409-longest-palindrome) |
 | [0496-next-greater-element-i](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0771-jewels-and-stones) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -268,6 +271,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0219-contains-duplicate-ii) |
+| [0567-permutation-in-string](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0658-find-k-closest-elements) |
 ## Counting Sort
 |  |
