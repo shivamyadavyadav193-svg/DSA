@@ -130,6 +130,7 @@
 | [1768-merge-strings-alternately](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -173,6 +174,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2810-faulty-keyboard](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2810-faulty-keyboard) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
