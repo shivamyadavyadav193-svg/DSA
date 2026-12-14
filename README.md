@@ -37,6 +37,7 @@
 | [0048-rotate-image](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0136-single-number) |
@@ -115,6 +116,7 @@
 | [0027-remove-element](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0189-rotate-array) |
@@ -187,6 +189,7 @@
 | ------- |
 | [0015-3sum](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0268-missing-number) |
