@@ -82,6 +82,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3483-unique-3-digit-even-numbers](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -226,6 +227,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [3483-unique-3-digit-even-numbers](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Binary Search
 |  |
 | ------- |
@@ -313,6 +315,7 @@
 | [0326-power-of-three](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0509-fibonacci-number) |
+| [3483-unique-3-digit-even-numbers](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -422,4 +425,8 @@
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0658-find-k-closest-elements) |
+## Enumeration
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
