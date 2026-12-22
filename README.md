@@ -23,6 +23,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1486-xor-operation-in-an-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2119-a-number-after-a-double-reversal) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2769-find-the-maximum-achievable-number) |
@@ -252,6 +253,7 @@
 | [0389-find-the-difference](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0389-find-the-difference) |
 | [0832-flipping-an-image](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0832-flipping-an-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1486-xor-operation-in-an-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1486-xor-operation-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
