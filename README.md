@@ -391,6 +391,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0226-invert-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -405,6 +406,7 @@
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0226-invert-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Queue
 |  |
 | ------- |
@@ -433,4 +435,12 @@
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3483-unique-3-digit-even-numbers) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
