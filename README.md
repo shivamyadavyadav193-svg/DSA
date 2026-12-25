@@ -64,6 +64,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0739-daily-temperatures) |
 | [0832-flipping-an-image](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0832-flipping-an-image) |
 | [0877-stone-game](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0905-sort-array-by-parity) |
@@ -339,6 +340,7 @@
 | [0155-min-stack](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -350,6 +352,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0739-daily-temperatures) |
 ## Pigeonhole Principle
 |  |
 | ------- |
