@@ -27,6 +27,7 @@
 | [2119-a-number-after-a-double-reversal](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2119-a-number-after-a-double-reversal) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2769-find-the-maximum-achievable-number) |
+| [3024-type-of-triangle](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3024-type-of-triangle) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Array
 |  |
@@ -88,6 +89,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/2942-find-words-containing-character) |
+| [3024-type-of-triangle](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3024-type-of-triangle) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3483-unique-3-digit-even-numbers](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Dynamic Programming
@@ -214,6 +216,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3024-type-of-triangle](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3024-type-of-triangle) |
 ## Hash Table
 |  |
 | ------- |
@@ -455,4 +458,8 @@
 | [0997-find-the-town-judge](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/shivamyadavyadav193-svg/DSA/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
